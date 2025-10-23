@@ -1,0 +1,102 @@
+body {
+  background: linear-gradient(135deg, #142850, #27496d);
+  font-family: "Poppins", sans-serif;
+  color: white;
+  margin: 0;
+  padding: 20px;
+  justify-content: center;
+}
+
+.app {
+  max-width: 420px;
+  margin: 60px auto;
+  background-color: #1a1a2e;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+h1 {
+  color: #00adb5;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.password-box {
+  display: flex;
+  background-color: #222831;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.password-input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  color: #fff;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+.copy-btn {
+  background-color: #ff2e63;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.copy-btn:hover {
+  background-color: #e61e50;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.option label {
+  font-size: 14px;
+  color: #d1d1d1;
+}
+
+input[type="range"] {
+  width: 150px;
+  accent-color: #4caf50;
+  cursor: pointer;
+}
+
+.generate-btn {
+  margin-top: 25px;
+  background-color: #008cff;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.generate-btn:hover {
+  background-color: #0077e6;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 13px;
+  color: #aaa;
+}
